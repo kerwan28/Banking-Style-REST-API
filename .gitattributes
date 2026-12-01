@@ -1,2 +1,6 @@
+# Automatically normalize text files
+* text=auto
+
+# Maven wrapper line endings
 /mvnw text eol=lf
 *.cmd text eol=crlf
